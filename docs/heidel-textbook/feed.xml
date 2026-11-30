@@ -11,6 +11,40 @@
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>【HEIDEL BEEREの教科書】11/30 取れる履歴の上限</title>
+      <description>【HEIDEL BEEREの教科書】11/30 取れる履歴の上限
+
+ソフトの指標・統計・検証の仕組みを、毎日1つずつ学ぶ講座です。
+
+今日のテーマ:
+・HLの1時間足は、APIが直近およそ5,000本(約7か月)しか返さない
+・検証の強さは、確かめた期間の長さに頼る
+・研究員の記録では、HLの4時間足が11月1日から更新停止
+・ALGOは全診断に合格しても、別期間の関門で4点に崩れた
+
+■ 今日の用語
+・取れる履歴の上限(HLの1時間足 約5,000本=約7か月の窓)
+
+■ 読み方の目安
+・窓の長さが、確かめたい期間より長いか
+・「最終更新」が今日から何日前か(1か月近いなら赤信号)
+
+■ やりがちな誤読
+・本数が多い=長く確かめた、と思うこと。見るのは「いつからいつまで」
+
+■ 明日見る1か所
+・データ更新状況の画面で、HLの1時間足の最初の日と最後の日
+
+本番組は情報提供のみで投資助言ではありません。
+
+#HEIDELBEERE #クオンツ #バックテスト #データの鮮度 #暗号資産</description>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/ryoheiraring/morning-radio/releases/download/heidel-textbook-2026-11-30/heidel-textbook-2026-11-30.mp3</guid>
+      <enclosure url="https://github.com/ryoheiraring/morning-radio/releases/download/heidel-textbook-2026-11-30/heidel-textbook-2026-11-30.mp3" length="5146270" type="audio/mpeg"/>
+      <itunes:duration>0:07:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【HEIDEL BEEREの教科書】11/29 束への追加テスト</title>
       <description>【HEIDEL BEEREの教科書】11/29 束への追加テスト
 
