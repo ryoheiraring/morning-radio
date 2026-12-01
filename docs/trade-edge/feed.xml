@@ -11,6 +11,33 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>【エッジの見つけ方】12/2 小口殺到の後の値動き</title>
+      <description>【エッジの見つけ方】12/2 小口殺到の後の値動き
+
+トレードの「確率的な優位(エッジ)」を、自分で見つけ・確かめ・管理する方法を毎回1つ紹介する番組です。
+
+■ 今日のコツ
+・約定1件あたりのサイズが急に小さくなった(小口が殺到した)後の値動きを、普通の時間帯と比べて数える
+・遅れて飛び乗った人が損な側に立つ、という仮説を、数えて確かめる
+
+■ 観察手順(3行以内)
+・Hyperliquid の約定履歴から15分ごとの件数と合計量を出し、1件あたりの平均サイズを求める
+・30日分で、同じ時間帯のふだんの半分以下になった15分に印をつける
+・印の後の1時間の戻り・続きを、印のない15分の後と並べて比べる(続けた印は1件にまとめ、30件以上を目安に)
+
+■ 明日から試せる1アクション
+・好きな銘柄を1つ選び、直近7日分の15分ごとの平均約定サイズを表にして、半分以下の時刻に印をつけ、件数を数える
+
+本番組は情報提供のみで投資助言ではありません。エッジは確率的な優位であり損失が出ることもあります
+
+#エッジの見つけ方 #トレード #Hyperliquid #検証 #暗号資産</description>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/ryoheiraring/morning-radio/releases/download/trade-edge-2026-12-02/trade-edge-2026-12-02.mp3</guid>
+      <enclosure url="https://github.com/ryoheiraring/morning-radio/releases/download/trade-edge-2026-12-02/trade-edge-2026-12-02.mp3" length="5000194" type="audio/mpeg"/>
+      <itunes:duration>0:06:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【エッジの見つけ方】12/1 米国株の寄り付き前後</title>
       <description>【エッジの見つけ方】12/1 米国株の寄り付き前後
 
