@@ -105,3 +105,4 @@
 - 2026-12-01  (103) オスカー賞市場の同点・判定元ルール ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Axios/DeFi Rate/Kalshi CFTC提出書類/CheckoutPage, オスカー賞, 同点, 短編部門, 並び順, Gumroad
 - 2026-12-02  (104) 2028年大統領選・出馬表明市場の判定ルール(探索委員会/正式表明/報道確認) ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Polymarket市場ページ/Kalshi契約条件書/CFTC提出書類/InsightRaider, 出馬表明市場, 2028年大統領選, 探索委員会, 正式表明, Gumroad
 - 2026-12-04  (105) スーパーボウルMVP市場の共同受賞・同点札の判定ルール ||| 早見表PDFをGumroadで単発・買い切り・月額販売, CFTC提出書類/DeFi Rate/Fortune/Dodo Payments, スーパーボウルMVP, 共同受賞, 同点札, Kalshi, Gumroad
+- 2026-12-05  (106) Google年間検索ランキング市場の判定ルール・急上昇順と人物部門の分割 ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Covers/Next.io/CryptoSlate/InsightRaider, Google Year in Search, 急上昇順, 人物部門, 俳優部門, Kalshi, Gumroad
