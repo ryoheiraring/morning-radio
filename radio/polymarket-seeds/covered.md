@@ -107,3 +107,4 @@
 - 2026-12-04  (105) スーパーボウルMVP市場の共同受賞・同点札の判定ルール ||| 早見表PDFをGumroadで単発・買い切り・月額販売, CFTC提出書類/DeFi Rate/Fortune/Dodo Payments, スーパーボウルMVP, 共同受賞, 同点札, Kalshi, Gumroad
 - 2026-12-05  (106) Google年間検索ランキング市場の判定ルール・急上昇順と人物部門の分割 ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Covers/Next.io/CryptoSlate/InsightRaider, Google Year in Search, 急上昇順, 人物部門, 俳優部門, Kalshi, Gumroad
 - 2026-12-06  (107) NFLシーズンMVP市場の決着ルール・AP基準とリーグ公式基準の差・同点の扱い ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Front Office Sports/コインスタッツ/Kalshi市場ページ/Creator Revenue Calculator, NFL MVP, AP通信, 同点は姓のアルファベット順, スーパーボウルの週, Gumroad
+- 2026-12-07  (108) 選手出場可否(アベイラビリティ)市場の取り下げ後の精算ルール ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Casino Beats/SCCG/Sports Illustrated/The Lines/Dodo Payments, 出場可否市場, 負傷, 取り下げ, CFTC, Kalshi, Gumroad
