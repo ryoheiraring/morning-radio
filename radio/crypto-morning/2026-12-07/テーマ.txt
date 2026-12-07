@@ -1,0 +1,6 @@
+米NSAのAI暗号研究規制検討とAI各社の研究停止 ||| NSA, Google, OpenAI, Anthropic, PQC
+イーサリアム財団のBN254警告とTornado Cash出金呼びかけ ||| Ethereum Foundation, Tornado Cash, BN254, ヴィタリック
+ビットコイン耐量子化の提案時期とセイラー氏の3段階 ||| アダム・バック, Blockstream, セイラー, 耐量子署名
+ビットコイン4.7万ドル反発と恐怖強欲指数6 ||| BTC, Fear & Greed, 時価総額
+ハイパーリキッドの手数料前日比99.9%減 ||| Hyperliquid, HYPE, DeFiLlama
+FOMC政策発表(12/9)まであと2日 ||| FOMC, 12月9日
