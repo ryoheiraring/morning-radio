@@ -109,3 +109,4 @@
 - 2026-12-06  (107) NFLシーズンMVP市場の決着ルール・AP基準とリーグ公式基準の差・同点の扱い ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Front Office Sports/コインスタッツ/Kalshi市場ページ/Creator Revenue Calculator, NFL MVP, AP通信, 同点は姓のアルファベット順, スーパーボウルの週, Gumroad
 - 2026-12-07  (108) 選手出場可否(アベイラビリティ)市場の取り下げ後の精算ルール ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Casino Beats/SCCG/Sports Illustrated/The Lines/Dodo Payments, 出場可否市場, 負傷, 取り下げ, CFTC, Kalshi, Gumroad
 - 2026-12-08  (109) 災害(ハリケーン・大雪)予測市場の判定ルール ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Axios/Marketplace/Insurance Journal/CFTC提出書類/Dodo Payments, 災害市場, ハリケーン, 国立ハリケーン・センター, 上陸と風速, Gumroad
+- 2026-12-09  (110) テレビ視聴者数市場の速報値・確定値の判定ルール ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Kalshi契約条件書/Covers/AP通信/Casino.org/CheckoutPage, 視聴者数市場, ニールセン, 速報値と確定値, アカデミー賞, スーパーボウル, Gumroad
