@@ -1,6 +1,6 @@
 {
- "generated_at_jst": "2026-12-09T05:00:50+09:00",
- "day": "2026-12-09",
+ "generated_at_jst": "2026-12-10T05:01:35+09:00",
+ "day": "2026-12-10",
  "loop_stopped": false,
  "loop_stop_reason": "",
  "loop_waiting": "",
@@ -10,8 +10,8 @@
  "processed_24h": 0,
  "api_cost_24h_usd": 0.0,
  "alerts": [
-  "2026-12-08T09:06:15\t【研究員 付随作業 失敗】unlock_paper: 失敗: Error tokenizing data. C error: Expected 19 fields in line 3, saw 23",
-  "2026-12-07T09:06:20\t【研究員 付随作業 失敗】unlock_paper: 失敗: Error tokenizing data. C error: Expected 19 fields in line 3, saw 23 / weekly_regime: 失敗: Error tokenizing data. C error: Expected 19 fields in line 3, saw 23"
+  "2026-12-09T09:06:13\t【研究員 付随作業 失敗】unlock_paper: 失敗: Error tokenizing data. C error: Expected 19 fields in line 3, saw 23",
+  "2026-12-08T09:06:15\t【研究員 付随作業 失敗】unlock_paper: 失敗: Error tokenizing data. C error: Expected 19 fields in line 3, saw 23"
  ],
  "note": ""
 }
