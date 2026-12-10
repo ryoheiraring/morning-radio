@@ -110,3 +110,4 @@
 - 2026-12-07  (108) 選手出場可否(アベイラビリティ)市場の取り下げ後の精算ルール ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Casino Beats/SCCG/Sports Illustrated/The Lines/Dodo Payments, 出場可否市場, 負傷, 取り下げ, CFTC, Kalshi, Gumroad
 - 2026-12-08  (109) 災害(ハリケーン・大雪)予測市場の判定ルール ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Axios/Marketplace/Insurance Journal/CFTC提出書類/Dodo Payments, 災害市場, ハリケーン, 国立ハリケーン・センター, 上陸と風速, Gumroad
 - 2026-12-09  (110) テレビ視聴者数市場の速報値・確定値の判定ルール ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Kalshi契約条件書/Covers/AP通信/Casino.org/CheckoutPage, 視聴者数市場, ニールセン, 速報値と確定値, アカデミー賞, スーパーボウル, Gumroad
+- 2026-12-11  (111) テスラ納車台数市場の判定元(公式IRページ/報道の合意/データ会社)の違い ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Tesla IR/Polymarket市場ページ/Gumroad公式ヘルプ, テスラ納車台数, 企業KPI市場, 判定元, 公式が無い時は最下段, Gumroad
