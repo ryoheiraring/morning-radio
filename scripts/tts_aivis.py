@@ -80,7 +80,26 @@ def split_sentences(paragraph: str):
     return [p.strip() for p in parts if p.strip()]
 
 
+# 音声合成が読み間違える名前を、読み上げ直前にひらがなへ置き換える(台本の表記がどうであっても効く保険)。
+READINGS = {
+    "怜生": "れお",
+    "怜平": "りょうへい",
+    "圭司": "けいじ",
+    "松井健": "まつい けん",
+    "植木": "うえき",
+    "苫米地英人": "とまべち ひでと",
+    "苫米地": "とまべち",
+}
+
+
+def fix_readings(text: str) -> str:
+    for k, v in READINGS.items():
+        text = text.replace(k, v)
+    return text
+
+
 def synthesize(text: str, style_id: int, speed: float, pitch: float, intona: float) -> bytes:
+    text = fix_readings(text)
     q = api(f"/audio_query?speaker={style_id}&text={urllib.parse.quote(text)}", method="POST")
     q["speedScale"] = speed
     q["pitchScale"] = pitch
