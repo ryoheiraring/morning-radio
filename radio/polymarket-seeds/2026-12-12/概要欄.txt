@@ -1,0 +1,21 @@
+【副業の種】12/12 株価指数市場の判定ルール早見表
+
+ポリマーケット周辺で、今週末から始められる小さな商売の種を毎日1つ紹介する番組です。
+
+今日のテーマ:
+エスアンドピー500などの株価指数の終値市場は、決着元(指数かETFか)・午後4時の時刻・同値の扱いが市場ごとに違います。
+その違いを一枚の早見表PDFにまとめ、Gumroadで単発・年間パス・月額のいずれかで販売する案です。
+決済・配送はGumroad、問い合わせはAI自動応答に任せる手離れ設計です。
+
+■ 見返し用
+案名: 株価指数(S&P500)終値市場の判定ルール早見表PDFをGumroadで販売
+出典URL: https://www.bloomberg.com/news/articles/2026-03-09/kalshi-polymarket-take-on-stock-options-with-s-p-500-bets (Bloomberg 2026/3/9)
+出典URL: https://www.solflare.com/prediction/financials/event/KXINXY-26DEC31H1600 (Solflare掲載のKalshi年末市場ページ)
+出典URL: https://defirate.com/odds/sp-500-year-end/ (DeFi Rate 2026年)
+出典URL: https://gumroad.com/help/article/66-gumroads-fees.html (Gumroad公式ヘルプ・手数料10%+50セント)
+数字: 単発980円×約60人、または年間パス2,980円×月約20人、または月額480円×約120人で月5万円ライン
+最初の一歩: S&P500年末市場を2つ選び、決着元・時刻・同値の扱いを表にまとめる
+
+本番組は情報提供のみで投資助言ではありません。
+
+#副業 #予測市場 #Polymarket #Kalshi #Gumroad
