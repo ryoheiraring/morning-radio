@@ -113,3 +113,4 @@
 - 2026-12-11  (111) テスラ納車台数市場の判定元(公式IRページ/報道の合意/データ会社)の違い ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Tesla IR/Polymarket市場ページ/Gumroad公式ヘルプ, テスラ納車台数, 企業KPI市場, 判定元, 公式が無い時は最下段, Gumroad
 - 2026-12-12  (112) 株価指数(S&P500)終値市場の判定ルール・決着元/午後4時/同値の扱い ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Bloomberg/Solflare/DeFi Rate/Gumroad公式ヘルプ, S&P500, 終値市場, ETF, 午後4時, 同値, Gumroad
 - 2026-12-13  (113) 薬の治験・FDA承認市場の決着ルール・根拠書類の名指し ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Business Wire/STAT News/OncoDaily/Kalshi公式ニュース, Kalshi, 治験, FDA承認, AppliedXL, 決着の根拠書類, Gumroad
+- 2026-12-15  (114) 予測市場の広告・インフルエンサー表示ルール(米規制当局の2026年12月3日の案) ||| 確認表PDFをGumroadで単発・年間パス・月額販売, The Block/Legal Sports Report/InsightRaider, 広告規制, インフルエンサー, 紹介者の責任, 誇大表現, Gumroad
