@@ -13,7 +13,12 @@ on:
     - cron: '30 22 * * *'   # 07:30 JST(保険2)
   push:
     branches: [main]
-    paths: ['prompts/asa-radio.md']   # 番組を足した直後に1回作る(公開済みの日は数秒で skip)
+    paths:
+      - 'prompts/asa-radio.md'            # 番組を足した直後に1回作る(公開済みの日は数秒で skip)
+      # 2026-12-16: GitHub の cron が 6〜18 時間遅れるようになったため、毎朝の起動の合図をこちらに移した。
+      # 研究員サーバーが毎朝 05:00 JST に必ず届ける報告書の push で全番組を作り始める (push は遅れない)。
+      # 上の cron 3 本は、報告書が届かなかった日の保険として残す。
+      - 'radio/heidel-daily/report.md'
   workflow_dispatch:
     inputs:
       show:
@@ -55,6 +60,12 @@ jobs:
             shows='["${{ github.event.inputs.show }}"]'
           else
             shows=$(python3 scripts/shows.py matrix "$today")
+          fi
+          # 大きく遅れた cron が日付の変わった直後 (0〜4時台 JST) に届いたら何もしない。
+          # その日の分は 05:00 の報告書 push で作る (深夜に翌日分を先に作ってしまうのを防ぐ)。
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date +%-H)" -lt 5 ]; then
+            echo "遅れて届いた cron (いま $(date +%H:%M) JST) のため、この便では作らない"
+            shows='[]'
           fi
           echo "today=$today"; echo "shows=$shows"
           echo "today=$today" >> "$GITHUB_OUTPUT"

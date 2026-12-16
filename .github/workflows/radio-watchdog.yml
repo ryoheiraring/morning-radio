@@ -89,6 +89,12 @@ jobs:
         continue-on-error: true
         run: |
           today=$(date +%F)
+          # 2026-12-16: この見張り自体が cron の遅れで日付の変わった後 (0〜8時台 JST) に届くことがある。
+          # その時間はまだ朝の便の前なので、欠けていると決めつけて再実行しない
+          # (報告書が届く前に作らせると、前日報告が「失敗のお知らせ」になってしまう)。
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date +%-H)" -lt 9 ]; then
+            echo "遅れて届いた見張り (いま $(date +%H:%M) JST)。朝の便の前なので確認しない"; exit 0
+          fi
           owner="${GH_REPO%%/*}"; name="${GH_REPO##*/}"
           check() {  # $1=番組ID。当日分が配信済みなら0
             pubdate=$(curl -fsS "https://$owner.github.io/$name/$1/feed.xml" 2>/dev/null | grep -m1 -oP '(?<=<pubDate>).*?(?=</pubDate>)')
