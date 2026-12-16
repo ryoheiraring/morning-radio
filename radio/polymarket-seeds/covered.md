@@ -115,3 +115,4 @@
 - 2026-12-13  (113) 薬の治験・FDA承認市場の決着ルール・根拠書類の名指し ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Business Wire/STAT News/OncoDaily/Kalshi公式ニュース, Kalshi, 治験, FDA承認, AppliedXL, 決着の根拠書類, Gumroad
 - 2026-12-15  (114) 予測市場の広告・インフルエンサー表示ルール(米規制当局の2026年12月3日の案) ||| 確認表PDFをGumroadで単発・年間パス・月額販売, The Block/Legal Sports Report/InsightRaider, 広告規制, インフルエンサー, 紹介者の責任, 誇大表現, Gumroad
 - 2026-12-16  (115) 世界一の富豪市場の判定ルール・フォーブス/ブルームバーグの基準と時刻の違い ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Protos/Prediction News/Gumroad公式ヘルプ, 世界一の富豪市場, フォーブス, ブルームバーグ長者番付, エリソン, マスク, Gumroad
+- 2026-12-17  (116) サトシ移動市場の判定ルール・判定元の名札(Arkham)訂正と追加説明 ||| 早見表PDFをGumroadで単発・年間パス・月額販売, CryptoSlate/Crypto Times/Dodo Payments, サトシ移動市場, Arkham, 名札の訂正, UMA, 50 BTC, Gumroad
