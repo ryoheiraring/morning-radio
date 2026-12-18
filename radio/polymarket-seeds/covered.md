@@ -117,3 +117,4 @@
 - 2026-12-16  (115) 世界一の富豪市場の判定ルール・フォーブス/ブルームバーグの基準と時刻の違い ||| 早見表PDFをGumroadで単発・年間パス・月額販売, Protos/Prediction News/Gumroad公式ヘルプ, 世界一の富豪市場, フォーブス, ブルームバーグ長者番付, エリソン, マスク, Gumroad
 - 2026-12-17  (116) サトシ移動市場の判定ルール・判定元の名札(Arkham)訂正と追加説明 ||| 早見表PDFをGumroadで単発・年間パス・月額販売, CryptoSlate/Crypto Times/Dodo Payments, サトシ移動市場, Arkham, 名札の訂正, UMA, 50 BTC, Gumroad
 - 2026-12-18  (117) 予測市場の口座乗っ取り・不正引き出し対策 ||| チェックリストPDFをGumroadで年間パス・単発販売, Decrypt/BleepingComputer/The Block/Gumroad公式ヘルプ, 口座乗っ取り, 10月29日の事件, 外部ツール経由, 取引一時停止, Gumroad
+- 2026-12-19  (118) サンタ配達数市場の判定ルール・NORAD最終カウンター・境目は上の札・数字なしは最下段 ||| 早見表PDFをGumroadで単発・買い切り販売, SCCG/CoinStats/Gumroad公式ヘルプ/Dodo Payments, サンタ配達数市場, NORAD, 境目は上の札, 12月31日, 最下段, Gumroad
