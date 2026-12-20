@@ -11,6 +11,35 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>【エッジの見つけ方】12/21 高値更新直後の続きを数える</title>
+      <description>【エッジの見つけ方】12/21 高値更新直後の続きを数える
+
+トレードの「エッジ(確率的な優位)」を、自分で見つけ・確かめ・管理する方法を毎回1つ紹介する対話番組です。
+
+今日のテーマ:
+直近30日の高値を終値で更新した直後の値動きを、でたらめな日と並べて数えます。
+高値の上で損切りを迫られる人と、追いかけて買う人。その偏りが続きにも戻りにも出るかを確かめます。
+手数料とずれを3倍で引いても残るかまで見ます。
+
+■ 今日のコツ
+・高値更新直後の続きを、でたらめな日と並べて数える
+■ 観察手順(3行以内)
+・Hyperliquid の BTC 無期限先物の日足で、過去30日高値を終値で抜けた日を過去1年分探す
+・続いた日は1つの塊として1件と数え、更新から24時間後までの値幅を書き出す
+・同じ数のでたらめな日と並べ、手数料とずれの3倍を引いても差が残るか見る
+■ 明日から試せる1アクション
+・BTC の日足で高値更新の日を過去1年分書き出し、塊にして件数を数える
+
+本番組は情報提供のみで投資助言ではありません。エッジは確率的な優位であり損失が出ることもあります
+
+#エッジの見つけ方 #トレード #検証 #Hyperliquid #暗号資産</description>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/ryoheiraring/morning-radio/releases/download/trade-edge-2026-12-21/trade-edge-2026-12-21.mp3</guid>
+      <enclosure url="https://github.com/ryoheiraring/morning-radio/releases/download/trade-edge-2026-12-21/trade-edge-2026-12-21.mp3" length="4649422" type="audio/mpeg"/>
+      <itunes:duration>0:06:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【エッジの見つけ方】12/20 板の厚みの偏りを数える</title>
       <description>【エッジの見つけ方】12/20 板の厚みの偏りを数える
 
