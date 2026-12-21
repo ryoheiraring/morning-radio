@@ -11,6 +11,39 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>【副業の種】12/22 注文の刻み変更の点検キット</title>
+      <description>【副業の種】12/22 注文の刻み変更の点検キット
+
+予測市場の周辺で、今週末から始められる小さな商売の種を毎日1つ紹介する番組です。
+今日のテーマ:
+Polymarketの短時間市場で、値段の刻み(ティックサイズ=値段を動かせる最小の幅)が12/23から変わります。
+ボット(自動注文プログラム)を作る人向けに、設定のズレを調べる道具を売る案です。
+予測市場向けの実額開示は見つからず、近い型の例と公開情報を使っています。
+
+■ 見返し用
+・案名:注文の刻み・最低注文数の点検キット(Gumroadで買い切り販売)
+・出典URL(crypto.news 2026/12/21・刻み変更):https://crypto.news/polymarket-tick-size-crypto-gold-silver-markets/
+・出典URL(Capwolf 2026年12月・刻み変更とボットへの影響):https://capwolf.com/polymarket-finer-pricing-hits-bitcoin-ethereum-crypto-markets/
+・出典URL(Polymarket公式ドキュメント・日付表示なし・2026/12/22確認):https://docs.polymarket.com/api-reference/wss/market
+・出典URL(Indie Hackers 2026/1/29・Changeflow創業者の投稿):https://www.indiehackers.com/post/6-5k-mrr-took-me-10-years-now-im-back-to-119-4klgfSjE73g0SBcU43Tw
+・出典URL(changedetection.io公式・日付表示なし・2026/12/22確認):https://changedetection.io/llms.txt
+・出典URL(X・Suhail Kakar氏の投稿・投稿日は未確認):https://x.com/SuhailKakar/status/2133597072880255341
+・数字:買い切り1,980円×26件で売上約5万円(手数料を引くと30件強)
+・数字:月額980円なら52人/年6,000円なら毎月9件の新規(いずれも手数料を引く前)
+・数字の前提:1ドル=150円で換算
+・最初の一歩:対象市場の刻みを読み取り、表に書き出すプログラムを作る
+・注意:12/23午前9時(米東部時間)の変更には間に合わないため、変更後と次回の変更が狙いです
+
+本番組は情報提供のみで投資助言ではありません。
+
+#副業 #予測市場 #Polymarket #個人開発</description>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/ryoheiraring/morning-radio/releases/download/polymarket-seeds-2026-12-22/polymarket-seeds-2026-12-22.mp3</guid>
+      <enclosure url="https://github.com/ryoheiraring/morning-radio/releases/download/polymarket-seeds-2026-12-22/polymarket-seeds-2026-12-22.mp3" length="5198620" type="audio/mpeg"/>
+      <itunes:duration>0:07:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【副業の種】12/21 ポケモンカード市場の判定ルール表</title>
       <description>【副業の種】12/21 ポケモンカード市場の判定ルール表
 

@@ -120,3 +120,4 @@
 - 2026-12-19  (118) サンタ配達数市場の判定ルール・NORAD最終カウンター・境目は上の札・数字なしは最下段 ||| 早見表PDFをGumroadで単発・買い切り販売, SCCG/CoinStats/Gumroad公式ヘルプ/Dodo Payments, サンタ配達数市場, NORAD, 境目は上の札, 12月31日, 最下段, Gumroad
 - 2026-12-20  (119) 予測市場の公益判断ルール(CFTC新規則・戦争/暗殺/テロ市場の個別審査と24州提訴) ||| 早見表PDFをGumroadで単発・年間パス・月額販売, 連邦官報/Front Office Sports/Cointelegraph/Gumroad公式ヘルプ, CFTC, 公益判断, 戦争・暗殺・テロ, 2027年2月8日施行, 24州提訴, Gumroad
 - 2026-12-21  (120) ポケモンカード価格市場の判定ルール・Collectr未鑑定価格と競売落札価格の違い ||| 早見表PDFをGumroadで単発・年間パス・月額販売, win.gg/BeInCrypto/Covers/Gumroad公式ヘルプ, ポケモンカード市場, Collectr, 未鑑定価格, ピカチュウ・イラストレーター, Gumroad
+- 2026-12-22  (121) 注文価格の刻み(ティックサイズ)変更 ||| 刻み・最低注文数の点検キットをGumroadで買い切り販売, crypto.news/Capwolf/Polymarket公式ドキュメント/Indie Hackers, ティックサイズ, 0.1セント刻み, ボット, 点検キット, Gumroad
