@@ -122,3 +122,4 @@
 - 2026-12-21  (120) ポケモンカード価格市場の判定ルール・Collectr未鑑定価格と競売落札価格の違い ||| 早見表PDFをGumroadで単発・年間パス・月額販売, win.gg/BeInCrypto/Covers/Gumroad公式ヘルプ, ポケモンカード市場, Collectr, 未鑑定価格, ピカチュウ・イラストレーター, Gumroad
 - 2026-12-22  (121) 注文価格の刻み(ティックサイズ)変更 ||| 刻み・最低注文数の点検キットをGumroadで買い切り販売, crypto.news/Capwolf/Polymarket公式ドキュメント/Indie Hackers, ティックサイズ, 0.1セント刻み, ボット, 点検キット, Gumroad
 - 2026-12-23  (122) 賭けない予想大会(パーティー用)の遊びキット ||| 印刷用PDFをGumroadで買い切り・年間版販売, CNBC/Coin Alert News/Covers/Etsy/Gumroad公式ヘルプ, 予想大会, 年越しゲーム, 確率の点数表, 新年会, Gumroad
+- 2026-12-25  (123) 予測市場の開発者向け仕様変更の見張り通知 ||| 公式ページの差分を自動で要約する通知をGumroadの月額会員で販売, DEV Community/casatrick Substack/Indie Hackers/changedetection.io, 仕様変更, 変更履歴の監視, NEX, ボット, Gumroad

@@ -1,0 +1,9 @@
+{
+ "show": "polymarket-seeds",
+ "date": "2026-12-25",
+ "title": "【副業の種】12/25 仕様変更の見張り通知＋月額会員",
+ "description": "【副業の種】12/25 仕様変更の見張り通知＋月額会員\n\n予測市場の周辺で、小さな副業の種を毎日1つ提案する番組です。\n\n今日のテーマ:\nポリマーケットの開発者向け仕様変更を、機械が毎日見張るサービスです。\n影響のある人に「直す点と期限」だけを届け、月額会員費をもらいます。\n12月はNEXへの移行など変更が続き、12/29にも対応が必要と伝えられています。\n個人の実額は、ページ監視ツール開発者の自己申告を紹介します(予測市場専門の実例は未確認)。\n\n■ 見返し用\n案名: 予測市場の仕様変更 見張り通知(★個人向け月980円の会員制)\n出典URL: DEV Community(casatrick・2026年12月18日更新) https://dev.to/casatrick/polymarket-nex-migration-the-trading-bot-checklist-updated-dec-18-31lh\n出典URL: casatrick Substack(2026年12月) https://casatrick.substack.com/p/polymarket-bot-news-nex-dec-29-deadline\n出典URL: LaunchPoly(2026年12月) https://launchpoly.com/blog/polymarket-nex\n出典URL: Indie Hackers(Trackly開発者の投稿・掲載日未確認) https://www.indiehackers.com/post/6-5k-mrr-took-me-10-years-now-im-back-to-119-4klgfSjE73g0SBcU43Tw\n出典URL: changedetection.io公式サイト(2026年12月25日確認) https://changedetection.io/\n出典URL: Indie Hackers(API監視ツールが有料客ゼロの投稿・掲載日未確認) https://www.indiehackers.com/post/i-launched-an-api-monitoring-tool-0-mrr-0-paying-users-heres-what-i-ve-tried-6f61831aa6\n数字(月5万円ライン): 月980円なら約60人/月2,980円なら約20人/年9,800円なら毎月約6人の新規購入(手数料差引後の概算)\n最初の一歩: 公式の変更履歴ページを1日1回保存し、前日との違いを出す仕組みを作る\n注意: 12/29の変更(15:00 UTC〜、日本時間12/30 0:00〜)は第三者の情報です。必ず公式で確認してください\n\n本番組は情報提供のみで投資助言ではありません\n\n#副業 #予測市場 #Polymarket #個人開発",
+ "duration_sec": 404,
+ "size_bytes": 4854430,
+ "url": "https://github.com/ryoheiraring/morning-radio/releases/download/polymarket-seeds-2026-12-25/polymarket-seeds-2026-12-25.mp3"
+}
