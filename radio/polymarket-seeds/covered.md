@@ -124,3 +124,4 @@
 - 2026-12-23  (122) 賭けない予想大会(パーティー用)の遊びキット ||| 印刷用PDFをGumroadで買い切り・年間版販売, CNBC/Coin Alert News/Covers/Etsy/Gumroad公式ヘルプ, 予想大会, 年越しゲーム, 確率の点数表, 新年会, Gumroad
 - 2026-12-25  (123) 予測市場の開発者向け仕様変更の見張り通知 ||| 公式ページの差分を自動で要約する通知をGumroadの月額会員で販売, DEV Community/casatrick Substack/Indie Hackers/changedetection.io, 仕様変更, 変更履歴の監視, NEX, ボット, Gumroad
 - 2026-12-26  (124) 予測市場ファン向け受注印刷グッズ ||| 確率の口ぐせTシャツ・ステッカーをAmazon Merch on Demand等で受注販売, KPTV/Articore年次報告/LONESOME TYPE/Merch Titans, Amazon Merch on Demand, 受注印刷, 口ぐせTシャツ, TeePublic, SUZURI
+- 2026-12-27  (125) 予測市場を扱う記事向けの挿絵素材 ||| ロゴなしのベクター挿絵をAdobe Stockに登録して分配収入, Cryptopolitan/GoKawiil(Wired紹介)/Adobe公式ヘルプ/Stock Photo Scout, Adobe Stock, ストックイラスト, ベクター画像, ロイヤリティ, 挿絵
