@@ -126,3 +126,4 @@
 - 2026-12-26  (124) 予測市場ファン向け受注印刷グッズ ||| 確率の口ぐせTシャツ・ステッカーをAmazon Merch on Demand等で受注販売, KPTV/Articore年次報告/LONESOME TYPE/Merch Titans, Amazon Merch on Demand, 受注印刷, 口ぐせTシャツ, TeePublic, SUZURI
 - 2026-12-27  (125) 予測市場を扱う記事向けの挿絵素材 ||| ロゴなしのベクター挿絵をAdobe Stockに登録して分配収入, Cryptopolitan/GoKawiil(Wired紹介)/Adobe公式ヘルプ/Stock Photo Scout, Adobe Stock, ストックイラスト, ベクター画像, ロイヤリティ, 挿絵
 - 2026-12-30  (126) 予測市場を題材にした先生向け授業教材 ||| 確率の読み方と危うさを扱う英語の授業プリントをTeachers Pay Teachersで販売, Lindsay Bowden公式ブログ/TPT公式ヘルプ/Illinois Gies/Yahoo Sports, Teachers Pay Teachers, 授業プリント, 確率の読み方, 金融教育, 先生向け教材
+- 2026-12-31  (127) 予測市場ツール作者向けの紹介ページ雛形 ||| Framer Marketplaceでテンプレートを販売・無料配布, Framer公式/CoinDesk/Action Network/Substack, Framer, 紹介ページ, テンプレート, 開発者向け, 紹介料
