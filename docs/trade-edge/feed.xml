@@ -11,6 +11,37 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>【エッジの見つけ方】1/1 利確と損切りの順番を確かめる</title>
+      <description>【エッジの見つけ方】1/1 利確と損切りの順番を確かめる
+
+トレードの確率的な優位を、自分で見つけ、確かめ、管理する方法を毎回1つ紹介する番組です。
+
+今日のテーマ:
+バックテストで、同じ足の中で利確と損切りの両方に届いた場合の数え方を扱います。
+順番を決めつけると、負けが勝ちに化けることがあります。
+Hyperliquidを舞台にした架空の例で、勝率の見え方の違いを確かめます。
+
+■ 今日のコツ
+・利確と損切りの両方に届いた足は、順番を確かめるまで勝ちにしない
+
+■ 観察手順(3行以内)
+・条件と利確・損切りの幅を先に決め、過去3か月の1時間足で場面を抜き出す
+・両方に届いた足は1分足で順番を確認し、分からなければ負けに数える
+・全部勝ちと全部負けの成績を並べ、手数料とスリッページも引く
+
+■ 明日から試せる1アクション
+・取引やルールから10件を選び、両方に届いた足がないか確かめる
+
+本番組は情報提供のみで投資助言ではありません。エッジは確率的な優位であり損失が出ることもあります
+
+#エッジの見つけ方 #バックテスト #検証 #暗号資産 #Hyperliquid</description>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/ryoheiraring/morning-radio/releases/download/trade-edge-2027-01-01/trade-edge-2027-01-01.mp3</guid>
+      <enclosure url="https://github.com/ryoheiraring/morning-radio/releases/download/trade-edge-2027-01-01/trade-edge-2027-01-01.mp3" length="3752272" type="audio/mpeg"/>
+      <itunes:duration>0:05:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【エッジの見つけ方】12/31 精算間隔の短縮後を数える</title>
       <description>【エッジの見つけ方】12/31 精算間隔の短縮後を数える
 
