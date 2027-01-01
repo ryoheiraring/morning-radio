@@ -128,3 +128,4 @@
 - 2026-12-30  (126) 予測市場を題材にした先生向け授業教材 ||| 確率の読み方と危うさを扱う英語の授業プリントをTeachers Pay Teachersで販売, Lindsay Bowden公式ブログ/TPT公式ヘルプ/Illinois Gies/Yahoo Sports, Teachers Pay Teachers, 授業プリント, 確率の読み方, 金融教育, 先生向け教材
 - 2026-12-31  (127) 予測市場ツール作者向けの紹介ページ雛形 ||| Framer Marketplaceでテンプレートを販売・無料配布, Framer公式/CoinDesk/Action Network/Substack, Framer, 紹介ページ, テンプレート, 開発者向け, 紹介料
 - 2027-01-01  (128) 予測市場業界の求人掲示板 ||| アジアから応募できるリモート求人の掲示板を企業の掲載料で運営, PM Wisdom/Gaps.com/Indie Hackers/PredictionJobs, 求人掲示板, 掲載料, リモート求人, 採用ページ, Stripe決済リンク
+- 2027-01-02  (129) 予測市場アプリ向けの画面デザイン部品集 ||| UIキットをUI8やGumroadで買い切り販売, Kalshi News/DeFi Rate/Polbots/TrustMRR/UI8, UIキット, UI8, Figma, 判定待ち画面, 払い戻し画面
